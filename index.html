@@ -47,10 +47,9 @@ above you, and the company administrators) and to the app owner. Your data is no
 <ul>
   <li><b>Supabase</b>: stores the accounts, records and photos (encrypted in transit and at rest).</li>
   <li><b>Google Firebase</b>: app diagnostics/analytics, app integrity checks, and the Gemini AI troubleshooting assistant.</li>
-  <li><b>Anthropic (Claude)</b>: only if a user chooses the Claude option in the troubleshooting assistant and enters an API key.</li>
   <li><b>Resend</b>: delivers report emails (shift reports and the monthly record archive).</li>
 </ul>
-<p>When you use the AI troubleshooting assistant, the fault description you enter is sent to the AI provider to produce
+<p>When you use the AI troubleshooting assistant, the equipment and fault details are sent to Google Gemini (through Firebase) to produce
 an answer. Do not include personal information in fault descriptions.</p>
 
 <h2>How long we keep it</h2>
