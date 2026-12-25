@@ -49,7 +49,8 @@ above you, and the company administrators) and to the app owner. Your data is no
   <li><b>Supabase</b>: stores the accounts, records and photos (encrypted in transit and at rest).</li>
   <li><b>Google Firebase</b>: app diagnostics/analytics, app integrity checks, delivery of job alerts to your phone
   (the job title, equipment, the name of the person who assigned or completed it, and the alert text), and the Gemini AI troubleshooting assistant.</li>
-  <li><b>Resend</b>: delivers report emails (shift reports and the monthly record archive).</li>
+  <li><b>Google Gmail</b>: sends shift report emails to the recipients your company has chosen.</li>
+  <li><b>Resend</b>: sends the monthly record archive, and shift reports if Gmail is unavailable.</li>
 </ul>
 <p>When you use the AI troubleshooting assistant, the equipment and fault details are sent to Google Gemini (through Firebase) to produce
 an answer. Do not include personal information in fault descriptions.</p>
